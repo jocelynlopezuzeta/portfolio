@@ -1,0 +1,283 @@
+/* ---------- Global ---------- */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FAF6F2;
+    color: #1A1A1A;
+    font-family: Arial, sans-serif;
+}
+
+/* ---------- Navigation ---------- */
+
+.site-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 58px;
+    padding-top: 38px;
+    padding-bottom: 40px;
+}
+
+.site-nav a {
+    font-family: "Libre Baskerville", serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #1A1A1A;
+    text-decoration: none;
+    position: relative;
+}
+
+.site-nav a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    width: 0;
+    height: 1px;
+    background-color: #8B1E3F;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.site-nav a:hover::after,
+.site-nav a.active::after {
+    width: 100%;
+}
+
+.site-nav a.active {
+    color: #8B1E3F;
+}
+
+/* ---------- Home ---------- */
+
+.home-page {
+    min-height: 100vh;
+    padding: 25px 8% 70px;
+    text-align: center;
+}
+
+.home-name {
+    font-family: "Libre Baskerville", serif;
+    font-size: 76px;
+    font-weight: 700;
+    margin: 0 0 35px;
+}
+
+.home-portrait {
+    width: 340px;
+    height: 460px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 35px;
+    border-radius: 2px;
+}
+
+.home-title {
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #8B1E3F;
+    margin: 0 0 20px;
+}
+
+.home-tags,
+.home-intro {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+/* ---------- Selected Works ---------- */
+
+.selected-works {
+    min-height: 100vh;
+    padding: 55px 7% 120px;
+}
+
+.selected-works h1 {
+    font-family: "Libre Baskerville", serif;
+    font-size: 28px;
+    font-weight: 400;
+    text-align: center;
+    margin: 0 0 85px;
+    color: #1A1A1A;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(320px, 500px));
+    gap: 95px 70px;
+    justify-content: center;
+    align-items: start;
+}
+
+.gallery-piece {
+    text-decoration: none;
+    color: #1A1A1A;
+    display: block;
+}
+
+.hero-piece {
+    grid-column: 1 / -1;
+    width: 78%;
+    max-width: 880px;
+    justify-self: center;
+    margin-bottom: 25px;
+}
+
+.gallery-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 2px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: transform 0.45s ease, opacity 0.45s ease;
+}
+
+.project-category {
+    margin: 12px 0 4px;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #8B1E3F;
+}
+
+.explore-project {
+    margin: 0;
+    font-size: 14px;
+    color: #1A1A1A;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.gallery-piece:hover .gallery-image {
+    transform: scale(1.01);
+    opacity: 0.95;
+}
+
+.gallery-piece:hover .explore-project {
+    color: #8B1E3F;
+    transform: translateX(4px);
+}
+
+/* ---------- Archive ---------- */
+
+.archive-page {
+    min-height: 100vh;
+    padding: 55px 7% 120px;
+}
+
+.archive-title {
+    font-family: "Libre Baskerville", serif;
+    font-size: 28px;
+    font-weight: 400;
+    text-align: center;
+    margin: 0 0 90px;
+    color: #1A1A1A;
+}
+
+.archive-section {
+    margin-bottom: 120px;
+}
+
+.archive-section-title {
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #8B1E3F;
+    margin: 0 0 38px;
+}
+
+.archive-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(320px, 500px));
+    gap: 85px 70px;
+    justify-content: center;
+    align-items: start;
+}
+
+.archive-piece {
+    display: block;
+    text-decoration: none;
+    color: #1A1A1A;
+}
+
+.archive-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 2px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: transform 0.45s ease, opacity 0.45s ease;
+}
+
+.archive-piece:hover .archive-image {
+    transform: scale(1.01);
+    opacity: 0.95;
+}
+
+.archive-piece:hover .explore-project {
+    color: #8B1E3F;
+    transform: translateX(4px);
+}
+
+/* ---------- About ---------- */
+
+.about-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 50px 8% 120px;
+}
+
+.about-text {
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+.about-text p {
+    font-size: 19px;
+    line-height: 2;
+    margin: 0 0 58px;
+}
+
+.connect-section {
+    margin-top: 90px;
+    text-align: center;
+}
+
+.connect-section h2 {
+    font-family: "Libre Baskerville", serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 28px;
+    color: #1A1A1A;
+}
+
+.connect-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.connect-links a {
+    font-family: "Libre Baskerville", serif;
+    font-size: 15px;
+    text-decoration: none;
+    color: #1A1A1A;
+    transition: color .3s ease;
+}
+
+.connect-links a:hover {
+    color: #8B1E3F;
+}.story-divider {
+    width: 100%;
+    text-align: center;
+    color: #8B1E3F;
+    font-size: 16px;
+    letter-spacing: 18px;
+    margin: 10px 0 55px;
+    user-select: none;
+}
